@@ -469,15 +469,4 @@ const TeacherStudentReport: React.FC = () => {
   );
 };
 
-export default function TeacherStudentReport() {
-  const navigate = useNavigate() // <-- add this inside the component
-
-  // Example usage:
-  // navigate('/some-path')
-  return (
-    <div>
-      {/* component JSX */}
-      <button onClick={() => navigate('/teacher/dashboard')}>Back</button>
-    </div>
-  )
-}
+export default function TeacherStudentReport();
